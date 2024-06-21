@@ -26,7 +26,7 @@ Failure Response
 ```json
 {"message":"EMAIL ERROR"}
 ```
-### Completing Sign Up
+# Completing Sign Up
 ```HTTP
 POST /signup HTTP/1.1
 Host: <HOST:PORT>
