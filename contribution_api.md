@@ -79,11 +79,11 @@ Success response:
         "id": "<CONTRIBUTION_ID>",
         "name": "<CONTRIBUTION_NAME>",
         "type": "<CONTRIBUTION_TYPE>",
-        "amount": <NUMERIC_VALUE>,
+        "amount": "<NUMERIC_VALUE>",
         "belongsToId": "<USER_ID>",
         "createdAt": "<TIMESTAMP>",
-        "approvedBy": <LIST_OF_USER_ID>,
-        "passed": <BOOLEAN>
+        "approvedBy": "<LIST_OF_USER_ID>",
+        "passed": "<BOOLEAN>"
     }
 }
 
