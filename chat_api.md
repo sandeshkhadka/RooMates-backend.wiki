@@ -3,7 +3,7 @@ Socket events:
 Server initiated events:
 | Events  | Message |
 | ------------- | ------------- |
-| recentMessages  | <Array of MESSAGE> |
+| recentMessages  | Array of MESSAGE |
 | serverToClientMessage  | MESSAGE  |
 | messageDeleted | messageId |
 
