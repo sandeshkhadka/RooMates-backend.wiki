@@ -8,7 +8,7 @@ Authorization: Bearer <JWT_TOKEN>
 {
     "name": "<CONTRIBUTION_NAME>",
     "type": "<CONTRIBUTION_TYPE>",
-    "amount":   <NUMERIC_VALUE> 
+    "amount":   "<NUMERIC_VALUE>" 
 
 }
 ```
@@ -20,11 +20,11 @@ Success Response:
         "id": "<CONTRIBUTION_ID>",
         "name": "<CONTRIBUTION_NAME>",
         "type": "<CONTRIBUTION_TYPE>",
-        "amount": <NUMERIC_VALUE>,
+        "amount": "<NUMERIC_VALUE>",
         "belongsToId": "<USER_ID>",
         "createdAt": "<TIMESTAMP>",
-        "approvedBy": <LIST_OF_USER_ID>,
-        "passed": <BOOLEAN>
+        "approvedBy": "<LIST_OF_USER_ID>",
+        "passed": "<BOOLEAN>"
     }
 }
 ```
@@ -34,7 +34,7 @@ Failure Response:
     "message": "Could not create Contribuion"
 }
 ```
-## Deleting a Contribution
+# Deleting a Contribution
 
 ```HTTP
 DELETE /api/contribution/<CONTRIBUTION_ID> HTTP/1.1
@@ -49,11 +49,11 @@ Success response:
         "id": "<CONTRIBUTION_ID>",
         "name": "<CONTRIBUTION_NAME>",
         "type": "<CONTRIBUTION_TYPE>",
-        "amount": <NUMERIC_VALUE>,
+        "amount": "<NUMERIC_VALUE>",
         "belongsToId": "<USER_ID>",
         "createdAt": "<TIMESTAMP>",
-        "approvedBy": <LIST_OF_USER_ID>,
-        "passed": <BOOLEAN>
+        "approvedBy": "<LIST_OF_USER_ID>",
+        "passed": "<BOOLEAN>"
     }
 }
 ```
@@ -64,7 +64,7 @@ Failure response:
 }
 ```
 
-## Approving a Contributin
+# Approving a Contributin
 
 ```HTTP
 POST /api/contribution/approve/<CONTRIBUTION_ID> HTTP/1.1
